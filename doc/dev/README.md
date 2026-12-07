@@ -4,12 +4,12 @@ This folder is an **orientation pack written for Claude Code** (not end users). 
 only job is to give an agent a fast, faithful overview of the repository: what
 exists, how it fits together, why it was built that way, and what is and isn't
 done. End-user docs live in `doc/source/` (Sphinx); the authoritative working
-rules live in the repo-root `CLAUDE.md`.
+rules live in the repo-root `AGENTS.md`.
 
-> **Relationship to `CLAUDE.md`**: `CLAUDE.md` is the source of truth for
+> **Relationship to `AGENTS.md`**: `AGENTS.md` is the source of truth for
 > *commands, the layer map, and the hard invariants you must not regress*. This
 > folder is the *narrative and depth* around it — rationale, per-area detail,
-> current status, testing methodology. When the two disagree, trust `CLAUDE.md`
+> current status, testing methodology. When the two disagree, trust `AGENTS.md`
 > and fix this folder.
 
 ## Read in this order

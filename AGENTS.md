@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
@@ -7,13 +7,13 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 > design decisions & rationale, the per-exchange capability matrix, testing
 > methodology + findings, current status, and the roadmap. Start at
 > [`doc/dev/README.md`](doc/dev/README.md) for a fuller picture than this file
-> gives. `CLAUDE.md` remains authoritative for commands and invariants.
+> gives. `AGENTS.md` remains authoritative for commands and invariants.
 
 ## Common conventions
 
-<!-- mirror of ~/.claude/CLAUDE.md — synced 2026-07-04 -->
+<!-- mirror of ~/.claude/AGENTS.md — synced 2026-12-07 -->
 
-Shared across my repos, mirrored from `~/.claude/CLAUDE.md` (the single source of
+Shared across my repos, mirrored from `~/.claude/AGENTS.md` (the single source of
 truth — if they ever disagree, the global file wins). Restated here so the repo
 stays self-contained:
 

@@ -93,7 +93,7 @@ Mandatory body sections (this precision is what makes agent handoff safe):
 ## Complexity → execution model
 
 The spawned agent's model is derived from the leaf's `complexity` (overridable via
-`model:`), mirroring the advisory table in [`../../../CLAUDE.md`](../../../CLAUDE.md):
+`model:`), mirroring the advisory table in [`../../../AGENTS.md`](../../../AGENTS.md):
 
 | `complexity` | model | for |
 |--------------|--------|-----|

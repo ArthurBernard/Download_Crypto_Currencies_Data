@@ -22,7 +22,7 @@ Three ways to drive it, all over the same core:
   daemon; the v3 line began at `v3.0.0` (2026-06-07). `develop` and `master` are
   level.
 - **Python 3.11–3.13** (CI matrix). `mypy` runs under 3.12 semantics (see
-  `CLAUDE.md`), strict on `domain/`.
+  `AGENTS.md`), strict on `domain/`.
 - **~480 unit tests** (+3 network E2E, opt-in) — green; `ruff` and `mypy` clean;
   Sphinx builds with 0 warnings.
 - **Seven exchanges**: binance, coinbase, kraken, bybit, okx, bitfinex, bitmex.
