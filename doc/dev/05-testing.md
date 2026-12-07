@@ -89,7 +89,7 @@ the same lesson at UI scale — a write is only real if the read returns it, and
 liveness must reflect what's actually captured.
 
 ## Invariants
-See `02-architecture.md` (and `CLAUDE.md`) for the full list. The data-path ones
+See `02-architecture.md` (and `AGENTS.md`) for the full list. The data-path ones
 worth re-stating: cursor-based trades pagination; per-type dedup keys; honest
 capabilities; ns int64 with `canonicalize()` before `concat`; bounded first
 backfill; cancellable backfills; one reference-counted HTTP client.

@@ -100,7 +100,7 @@ choose paginator (OHLC forward / trades cursor) → adapter `fetch_*_page` over
 provenance) → progress/log to `EventBus` + `RunsStore`. Cancellation is
 cooperative via a `stop_event` (`DELETE /api/backfill/{id}`).
 
-## Hard invariants (do not regress — mirrored in `CLAUDE.md`)
+## Hard invariants (do not regress — mirrored in `AGENTS.md`)
 - Trades pagination is **cursor-based**; OHLC snaps start to the bar, never a
   fixed window for trades.
 - Dedup key is **per data type**; `TS` alone is unique only for OHLC.
